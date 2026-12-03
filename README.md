@@ -10,11 +10,16 @@ A streaming pipeline built using Confluent Cloud, Kafka, and Flink SQL to proces
 
 ## Architecture
 
-sales_stream Topic
-    ↓
-Flink SQL Processing
-    ↓
-customer_premium_summary Materialized Table
+```mermaid
+flowchart TD
+    A[sales_stream Topic]
+    B[Flink SQL Processing]
+    C[customer_premium_summary Materialized Table]
+
+    A --> B
+    B --> C
+```
+
 
 ## Technology
 
